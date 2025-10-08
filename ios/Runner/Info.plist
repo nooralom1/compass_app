@@ -4,6 +4,10 @@
 <dict>
     <key>NSLocationWhenInUseUsageDescription</key>
     <string>We use your location to show compass direction.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+    <string>This app needs access to your location to show compass direction.</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>This app needs access to your location even when running in the background.</string>
 
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
